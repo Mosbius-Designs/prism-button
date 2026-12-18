@@ -1,0 +1,193 @@
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background: #EFEAED;
+}
+
+.stage {
+  width: min(100%, 876px);
+  container-type: inline-size;
+}
+
+.prism {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 876 / 486;
+  border: none;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+}
+
+.prism span {
+  position: absolute;
+  pointer-events: none;
+}
+
+.prism:focus-visible {
+  outline: 3px solid #601841;
+  outline-offset: -4px;
+}
+
+.prism:active {
+  transform: translateY(.6cqw) scale(.985);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .prism {
+    transition: transform 160ms ease;
+  }
+}
+
+.prism .refracted-color {
+  left: 5.5936cqw;
+  top: 28.9954cqw;
+  width: 76.484cqw;
+  height: 17.1233cqw;
+  border-radius: 8.5616cqw;
+  filter: blur(2.6256cqw);
+  opacity: 0.88;
+  background: linear-gradient(100deg,#731657 0%,#D92761 13%,#DE53AC 27%,#FF6CAA 69%,#FFA36C 100%);
+  box-shadow: -1.2557cqw 0.7991cqw 1.8265cqw #69194573;
+}
+
+.prism .caustic {
+  left: 10.5023cqw;
+  top: 36.6438cqw;
+  width: 64.4977cqw;
+  height: 6.1644cqw;
+  border-radius: 3.0822cqw;
+  filter: blur(1.9406cqw);
+  opacity: 0.72;
+  background: linear-gradient(98deg,#F77892 0%,#FFB1E5 20%,#FFADCA 74%,#FFB89E 100%);
+}
+
+.prism .refracted-base {
+  left: 9.7032cqw;
+  top: 12.5571cqw;
+  width: 80.5936cqw;
+  height: 27.3973cqw;
+  border-radius: 13.6986cqw;
+  background: linear-gradient(106deg,#421535 0%,#FA84DD 14%,#8D325E 24%,#F598CC 60%,#FFAA64 88%,#592334 100%);
+  box-shadow: 0cqw 0.5708cqw 1.0274cqw #56173975,
+    inset 0cqw -0.5708cqw 0.6849cqw #FFF1CBed,
+    inset 0.1142cqw -1.9406cqw 1.7123cqw #73224Bb8;
+}
+
+.prism .crystal-rim {
+  left: 9.4749cqw;
+  top: 8.105cqw;
+  width: 81.0502cqw;
+  height: 28.7671cqw;
+  border-radius: 14.3836cqw;
+  background: linear-gradient(142deg,#F8E8EF 0%,#3D2035 11%,#CAB3C5 29%,#FFF6FA 56%,#9B5050 80%,#FFE2B3 100%);
+  box-shadow: inset 0cqw 0.4566cqw 0.6849cqw #FFFFFFb5,
+    0cqw 0.5708cqw 0.7991cqw #46102Eb3;
+}
+
+.prism .glass-shell {
+  left: 10.1598cqw;
+  top: 8.9041cqw;
+  width: 79.6804cqw;
+  height: 27.3973cqw;
+  border-radius: 13.6986cqw;
+  background: linear-gradient(180deg,#705062 0%,#713057 23%,#42112D 49%,#A33452 76%,#F672AC 100%);
+  box-shadow: inset 1.3699cqw 0cqw 2.1689cqw #32172Feb,
+    inset -1.3699cqw 0.2283cqw 1.9406cqw #673122e0,
+    inset 0cqw -0.4566cqw 0.5708cqw #FFE9FDed,
+    inset -0.4566cqw 0.9132cqw 1.2557cqw #FFCEEFe0;
+}
+
+.prism .tinted-lens {
+  left: 13.3562cqw;
+  top: 12.8995cqw;
+  width: 73.2877cqw;
+  height: 21.8037cqw;
+  border-radius: 10.9589cqw;
+  background: linear-gradient(180deg,#B74991 0%,#712449 18%,#381222 47%,#57151F 72%,#D94365 100%);
+  box-shadow: inset 0.1142cqw 0.5708cqw 1.0274cqw #491336cc,
+    inset 0cqw -0.6849cqw 1.3699cqw #FF9953d9,
+    inset 0cqw -0.2283cqw 0.4566cqw #FFF5D8f2,
+    0cqw -0.4566cqw 1.484cqw #F957CDab,
+    inset 0cqw -2.7397cqw 3.653cqw #D93E7787;
+}
+
+.prism .edge-glint {
+  left: 18.4932cqw;
+  top: 35.0457cqw;
+  width: 62.7854cqw;
+  height: 0.6849cqw;
+  border-radius: 0.3425cqw;
+  filter: blur(0.2283cqw);
+  opacity: 0.88;
+  background: linear-gradient(90deg,#A03377 0%,#FFCCFE 22%,#FFACB3 70%,#FFBE74 100%);
+  box-shadow: 0cqw 0.2283cqw 0.7991cqw #FFB6EAd6;
+}
+
+.prism .upper-reflection {
+  left: 21.347cqw;
+  top: 9.8174cqw;
+  width: 57.9909cqw;
+  height: 1.9406cqw;
+  border-radius: 1.0274cqw;
+  filter: blur(0.6849cqw);
+  opacity: 0.82;
+  background: linear-gradient(93deg,#C8B6D6 0%,#FFF8FC 100%);
+  box-shadow: 0cqw 0.4566cqw 1.3699cqw #FFBCFF99;
+}
+
+.prism .rose-light {
+  left: 19.4064cqw;
+  top: 31.1644cqw;
+  width: 61.6438cqw;
+  height: 2.968cqw;
+  border-radius: 1.484cqw;
+  filter: blur(0.5708cqw);
+  opacity: 0.93;
+  background: linear-gradient(90deg,#FFAF52 0%,#FF5DCB 15%,#FF9CC6 45%,#FF659D 78%,#FFBF44 100%);
+  box-shadow: inset 0cqw -0.3425cqw 0.4566cqw #FFF7C4e5,
+    0cqw 0.4566cqw 1.8265cqw #FF6CBDff,
+    0cqw -0.5708cqw 2.0548cqw #FF5588d4;
+}
+
+.prism .ruby-flare {
+  left: 13.9269cqw;
+  top: 13.9269cqw;
+  width: 3.653cqw;
+  height: 0.9132cqw;
+  border-radius: 0.4566cqw;
+  transform: rotate(-31deg);
+  filter: blur(0.1142cqw);
+  background: linear-gradient(90deg,#BF1035 0%,#FF795C 53%,#FF2046 100%);
+  box-shadow: 0cqw 0cqw 1.484cqw #FF003Cff,
+    0.2283cqw 0.3425cqw 2.1689cqw #FF4200c7;
+}
+
+.prism .ruby-spark {
+  left: 17.8082cqw;
+  top: 12.5571cqw;
+  width: 1.2557cqw;
+  height: 0.6849cqw;
+  border-radius: 0.3425cqw;
+  transform: rotate(-24deg);
+  filter: blur(0.1142cqw);
+  background: linear-gradient(120deg,#FFCE85 0%,#FF2842 100%);
+  box-shadow: 0cqw 0cqw 0.9132cqw #FF263Bff;
+}
+
+.prism .caption {
+  left: 0cqw;
+  top: 16.21cqw;
+  width: 100cqw;
+  height: 11.4155cqw;
+  text-align: center;
+  font-family: Arial;
+  font-size: 7.0776cqw;
+  line-height: 11.4155cqw;
+  letter-spacing: -0.1712cqw;
+  color: #FFF8FB;
+}
